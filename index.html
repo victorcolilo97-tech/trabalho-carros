@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Atividade Carros Sinodal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="menu-superior">
+    <a href="#">VEÍCULOS NOVOS</a> |
+    <a href="#">VEÍCULOS SEMINOVOS</a> |
+    <a href="#">TABELA FIPE</a> |
+    <a href="#">ENTRE EM CONTATO</a>
+  </div>
+
+  <div class="banner">
+    <h3>Seu usado vale mais aqui na nossa loja</h3>
+    <button onclick="cliqueBotao()">Faça uma cotação</button>
+  </div>
+
+  <h1 style="text-align: center;">VEÍCULOS EM DESTAQUE</h1>
+    <div id="lista-conteiner">
+  <div  class="lista-carros">
+   
+    
+
+    <div class="card-carro">
+      <img src="img/civic_vermelho.jpg">
+      <div class="info">
+        <h3>Honda Civic 2024</h3>
+        <p>Cor: Vermelha</p>
+        <p>Valor: R$ 140.000,00</p>
+        <button class="btn-comprar" onclick="comprarCarro('Civic')">Comprar</button>
+      </div>
+    </div>
+
+    <div class="card-carro">
+      <img
+       src="img/corolla_azul.jpg">
+      <div class="info">
+        <h3>Toyota Corolla 2020</h3>
+        <p>Cor: Azul</p>
+        <p>Valor: R$ 101.000,00</p>
+        <button class="btn-comprar" onclick="comprarCarro('Corolla')">Comprar</button>
+      </div>
+    </div>
+
+    <div class="card-carro">
+      <img
+        src="img/hyundai_branco.jpg">
+      <div class="info">
+        <h3>Hyundai HB-20</h3>
+        <p>Cor: Branca</p>
+        <p>Valor: R$ 70.000,00</p>
+        <button class="btn-comprar" onclick="comprarCarro('HB-20')">Comprar</button>
+      </div>
+    </div>
+
+  </div>
+    </div>
+
+  <div class="rodape">
+    <span>Copyright 2025 - Carros Sinodal Web</span>
+    <div class="links-rodape">
+      <a href="#">Politica de privacidade</a> |
+      <a href="#">Redes sociais</a> |
+      <a href="#">Fale conosco</a>
+      
+    </div>
+  </div>
+  
+<script src="script.js"></script>
+</body>
+
+</html>
